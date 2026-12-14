@@ -1,5 +1,5 @@
-const CACHE = 'financeos-v2';
-const FILES = ['./financeos.html','./manifest.json'];
+const CACHE = 'financeos-v8';
+const FILES = ['./index.html','./manifest.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
